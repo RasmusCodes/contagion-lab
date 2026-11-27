@@ -5,6 +5,8 @@ Treasury yields, credit, FX, commodities and volatility indices. It combines a t
 a dynamic network-modelling library, regime models, a stress-testing engine, portfolio-risk tools, six research
 studies with a reproducible report, and an interactive dashboard.
 
+**Project page:** [rasmuscodes.github.io/projects/contagion-lab](https://rasmuscodes.github.io/projects/contagion-lab/)
+
 **Results:** the full report is [outputs/report/report.md](outputs/report/report.md) (renders here, with figures)
 and `outputs/report/report.html` (self-contained, light and dark themes; download and open). Tables behind every
 number are CSV files in [outputs/tables](outputs/tables).
@@ -114,3 +116,8 @@ exposure (Euler risk, factor betas, VaR / ES, scenario P&L by channel) and findi
   how to check it by perturbing the future).
 
 Research use only; nothing here is investment advice.
+
+## Licence
+
+Code and documents: MIT (`LICENSE`). The data are not part of this repository; each source (Yahoo Finance, FRED,
+Cboe, the Federal Reserve) keeps its own terms.
